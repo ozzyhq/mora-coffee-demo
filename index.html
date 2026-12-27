@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#211711">
+    <meta name="description" content="MORA Coffee dijital menü">
+
+    <title>MORA Coffee | Dijital Menü</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <a href="#" class="logo">
+            <span>MORA</span>
+            <small>COFFEE & BISTRO</small>
+        </a>
+
+        <nav>
+            <a href="#menu">Menü</a>
+            <a href="#about">Hakkımızda</a>
+            <a href="#contact">İletişim</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <div class="hero-content">
+
+                <span class="eyebrow">
+                    GÜZEL ANLAR, GÜZEL KAHVELER
+                </span>
+
+                <h1>
+                    Bir fincan<br>
+                    <em>mutluluk.</em>
+                </h1>
+
+                <p>
+                    Özenle hazırlanan kahveler, taptaze lezzetler
+                    ve kendine ayıracağın güzel bir mola.
+                </p>
+
+                <a href="#menu" class="primary-btn">
+                    Menüyü Keşfet <span>↗</span>
+                </a>
+
+            </div>
+
+            <div class="hero-image"></div>
+
+        </section>
+
+        <section class="menu-section" id="menu">
+
+            <div class="section-heading">
+                <span class="eyebrow">HER YUDUMDA KEYİF</span>
+                <h2>Menümüz</h2>
+                <p>Canının çektiği lezzeti keşfet.</p>
+            </div>
+
+            <div class="categories">
+                <button class="category active" data-category="all">
+                    Tümü
+                </button>
+
+                <button class="category" data-category="hot">
+                    Sıcak Kahveler
+                </button>
+
+                <button class="category" data-category="cold">
+                    Soğuk İçecekler
+                </button>
+
+                <button class="category" data-category="dessert">
+                    Tatlılar
+                </button>
+
+                <button class="category" data-category="food">
+                    Atıştırmalıklar
+                </button>
+            </div>
+
+            <div class="menu-grid" id="menu-grid"></div>
+
+            <p class="empty-message" id="empty-message" hidden>
+                Bu kategoride henüz ürün bulunmuyor.
+            </p>
+
+        </section>
+
+        <section class="about-section" id="about">
+
+            <div class="about-image"></div>
+
+            <div class="about-content">
+                <span class="eyebrow">BİZİM HİKÂYEMİZ</span>
+
+                <h2>
+                    Kahveden<br>
+                    <em>daha fazlası.</em>
+                </h2>
+
+                <p>
+                    MORА Coffee, günün telaşından uzaklaşıp
+                    kendine küçük bir mola verebileceğin
+                    samimi bir buluşma noktası.
+                </p>
+
+                <p>
+                    Kaliteli malzemeler, özenli sunumlar ve
+                    her zaman sıcak bir karşılama.
+                </p>
+            </div>
+
+        </section>
+
+        <section class="contact-section" id="contact">
+
+            <span class="eyebrow">BİR KAHVEYE BEKLERİZ</span>
+
+            <h2>Görüşelim.</h2>
+
+            <div class="contact-grid">
+
+                <div>
+                    <h3>Adres</h3>
+                    <p>Kayapınar / Diyarbakır</p>
+                </div>
+
+                <div>
+                    <h3>Çalışma Saatleri</h3>
+                    <p>Her gün: 09.00 – 23.00</p>
+                </div>
+
+                <div>
+                    <h3>İletişim</h3>
+                    <p>05XX XXX XX XX</p>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="logo footer-logo">
+            <span>MORA</span>
+            <small>COFFEE & BISTRO</small>
+        </div>
+
+        <p>© <span id="year"></span> MORA Coffee. Tüm hakları saklıdır.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
